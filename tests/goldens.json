@@ -1,0 +1,29 @@
+[
+  {
+    "input": "Name any city in France?",
+    "actual_output": "Paris",
+    "expected_output": "Any of the cities in France are Paris, Lyon, Marseille, Toulouse, Nice, Nantes, Strasbourg, Montpellier, Bordeaux, Lille.",
+    "retrieval_context": [
+      "Paris",
+      "Lyon",
+      "Marseille",
+      "Toulouse",
+      "Nice",
+      "Nantes",
+      "Strasbourg",
+      "Montpellier",
+      "Bordeaux",
+      "Lille"
+    ]
+  },
+  {
+    "input": "What is the capital of France?",
+    "actual_output": "Paris",
+    "expected_output": "Paris",
+    "retrieval_context": [
+      "Paris",
+      "Berlin",
+      "Madrid"
+    ]
+  }
+]
